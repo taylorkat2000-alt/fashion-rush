@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Rush</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Fashion Rush</h1>
+        <p>Catch it. Style it. Score it.</p>
+    </header>
+
+    <main>
+
+        <section class="instructions">
+            <h2>How to Play</h2>
+            <p>Move your shopping bag to catch falling fashion items and earn points!</p>
+
+            <ul>
+                <li>Use the left and right arrow keys to move.</li>
+                <li>Catch clothing and accessories to earn 10 points.</li>
+                <li>Avoid trash items to keep your lives.</li>
+                <li>You have 3 lives and 30 seconds.</li>
+                <li>Try to get the highest score!</li>
+            </ul>
+        </section>
+
+        <section class="game-section">
+            <h2>Ready to Play?</h2>
+
+            <div class="scoreboard">
+                <p>Score: <span id="score">0</span></p>
+                <p>Time: <span id="timer">30</span>s</p>
+                <p>Lives: <span id="lives">3</span></p>
+            </div>
+
+            <div id="game-container"
+                 role="region"
+                 aria-label="Fashion Rush game area">
+            </div>
+
+            <p id="game-status" role="status"></p>
+
+            <div class="movement-controls">
+                <button id="left-button" aria-label="Move left">
+                    &larr; Left
+                </button>
+
+                <button id="right-button" aria-label="Move right">
+                    Right &rarr;
+                </button>
+            </div>
+
+            <div class="game-buttons">
+                <button id="start-button">Start Game</button>
+                <button id="restart-button">Restart Game</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fashion Rush | Created by Taylor Owens</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
